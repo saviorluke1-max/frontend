@@ -72,7 +72,7 @@ const Otp = () => {
       <AuthHeading
         title={
           <>
-            Welcome to Texrat
+            Welcome to Fidelity
             <br />
             Online Banking
           </>
@@ -143,7 +143,7 @@ const Otp = () => {
           </a>
           <span aria-hidden="true">|</span>
           <a href="/transfer" className="hover:underline">
-            Get Texrat transfer
+            Get Fidelity transfer
           </a>
         </div>
         <div className="flex flex-wrap items-center gap-x-3 text-xs font-medium text-[#1a1fb5]">
