@@ -83,7 +83,7 @@ const Pin = () => {
       <AuthHeading
         title={
           <>
-            Welcome to Texrat
+            Welcome to Fidelity
             <br />
             Online Banking
           </>
