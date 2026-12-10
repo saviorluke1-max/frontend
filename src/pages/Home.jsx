@@ -24,7 +24,7 @@ const FORGOT_PASSWORD_ROUTE = "/forgot-password";
 const linkRows = [
   [
     { label: "New Account? Register Here", to: "/register", pipe: true },
-    { label: "Get Texrat transfer", to: "/transfer" },
+    { label: "Get Fidelity transfer", to: "/transfer" },
   ],
   [{ label: "Request for a loan", to: "/loan" }],
   [
@@ -87,7 +87,7 @@ const Login = () => {
       <AuthHeading
         title={
           <>
-            Welcome to Texrat
+            Welcome to Fidelity
             <br />
             Online Banking
           </>
